@@ -1,0 +1,26 @@
+/*
+- Name: Anurag Negi
+- Roll: 590038663
+- Day: 35 Question: 70
+- Date: 01-12-2026
+- PROBLEM STATEMENT:
+- Rotate an array to the right by k positions.
+*/
+#include <stdio.h>
+int main() {
+    int n, k;
+    scanf("%d", &n);
+    int arr[n], temp[n];
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+    }
+    scanf("%d", &k);
+    k = k % n;
+    for (int i = 0; i < n; i++) {
+        temp[(i + k) % n] = arr[i];
+    }
+    for (int i = 0; i < n; i++) {
+        printf("%d ", temp[i]);
+    }
+    return 0;
+}
